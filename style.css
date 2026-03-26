@@ -1,0 +1,28 @@
+.border-gradient{
+    border: 5px solid;
+    border-image:linear-gradient(#4776E6,#8E54E9)1;
+    border-radius: 10px !important;
+}
+.Gradient-Purple{
+    background-image: linear-gradient(#4776E6,#8E54E9);
+}
+.text-font{
+    color: #000000;
+}
+.Purple90{
+    color: #31135E;
+}
+.PurpleLight{
+    color: #AF52DE;
+}
+.p{
+    color: #505258;
+}
+.bg-color{
+    background-image: -webkit-linear-gradient(#AF52DE0F);
+    backdrop-filter: blur(500px);
+
+}
+
+
+    
